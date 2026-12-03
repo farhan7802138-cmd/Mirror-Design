@@ -45,20 +45,6 @@ export default function Footer({ variant = 'standard' }) {
               <strong>Mirror Design Sialkot</strong> serving Sialkot and surrounding areas (including Sialkot Cantt, Daska, Sambrial, Pasrur, Ugoki, and Wazirabad Road).
             </p>
             <div className="footer-social">
-              {/* Facebook */}
-              <a href="[Facebook URL]" aria-label="Facebook" id="footer-facebook">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-                  <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" />
-                </svg>
-              </a>
-              {/* Instagram */}
-              <a href="[Instagram URL]" aria-label="Instagram" id="footer-instagram">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5" fill="none" stroke="currentColor" strokeWidth="2" />
-                  <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z" fill="none" stroke="currentColor" strokeWidth="2" />
-                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
-                </svg>
-              </a>
               {/* WhatsApp */}
               <a href="https://wa.me/923021054485" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" id="footer-whatsapp">
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">

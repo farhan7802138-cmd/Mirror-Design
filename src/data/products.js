@@ -1684,8 +1684,8 @@ export const products = [
       "Safety Rating": "Certified High-Impact & Lateral Load Architectural Safety Compliance",
       "Lead Time": "5 to 7 Working Days (Measurement to Turnkey Installation)"
     },
-    "seoTitle": "Luxury 12mm Tempered Glass Staircase Railing Sialkot | Rahman Glass",
-    "metaDesc": "Custom Luxury 12mm Tempered Glass Staircase Railing in Sialkot. Matte black handrail, heavy spigot clamps, free measurement & professional installation. WhatsApp: +92 302 1054485.",
+    "seoTitle": "12mm Tempered Glass Staircase Railing Sialkot | Rahman",
+    "metaDesc": "Custom 12mm Tempered Glass Staircase Railing in Sialkot. Matte black handrail, spigot clamps & free site measurement. WhatsApp: +92 302 1054485.",
     "keywords": [
           "luxury 12mm tempered glass staircase railing sialkot",
           "luxury 12mm tempered glass staircase railing",
@@ -1726,8 +1726,8 @@ export const products = [
       "Mounting Clamps": "Solid Cast Stainless Steel D-Type Glass Clamps with EPDM Gaskets",
       "Application": "Interior Staircases, Mezzanine Openings, Balconies & Outdoor Terraces"
     },
-    "seoTitle": "Stainless Steel & Tempered Glass Balustrade Sialkot | Rahman Glass",
-    "metaDesc": "Architectural Stainless Steel & Tempered Glass Balustrade in Sialkot. Rust-proof SS 304 posts with clear safety glass. Free site visit. WhatsApp +92 302 1054485.",
+    "seoTitle": "Stainless Steel Glass Balustrade Sialkot | Rahman",
+    "metaDesc": "Architectural Stainless Steel & Tempered Glass Balustrade in Sialkot. Rust-proof SS 304 posts & safety glass. Free site visit: +92 302 1054485.",
     "keywords": [
           "stainless steel & tempered glass balustrade sialkot",
           "stainless steel & tempered glass balustrade",
@@ -1767,8 +1767,8 @@ export const products = [
       "Application": "Front Elevation Balconies, First Floor Terraces, Verandas & Rooftop Balustrades",
       "Lead Time": "5 to 7 Working Days (Measurement to Turnkey Installation)"
     },
-    "seoTitle": "Toughened Aluminium Glass Balcony Railing Sialkot | Rahman Glass",
-    "metaDesc": "Custom Toughened Aluminium Glass Balcony Railing in Sialkot. 12mm tempered safety glass, 6063-T6 alloy posts & handrail. Free laser estimate & fitting. WhatsApp: +92 302 1054485.",
+    "seoTitle": "Toughened Glass Balcony Railing Sialkot | Rahman Glass",
+    "metaDesc": "Custom Toughened Aluminium Glass Balcony Railing in Sialkot. 12mm tempered glass & 6063-T6 alloy handrail. Free laser quote: +92 302 1054485.",
     "keywords": [
           "toughened aluminium glass balcony railing sialkot",
           "toughened aluminium glass balcony railing",
@@ -1812,7 +1812,7 @@ export const products = [
       "Application": "Modern House Corner Balconies, Open Terrace Lounges, Mezzanine Landings & Villa Elevations",
       "Lead Time": "5 to 7 Working Days (Measurement to Turnkey Installation)"
     },
-    "seoTitle": "Modern Aluminium Base Channel Glass Balcony Railing Sialkot | Rahman Glass",
+    "seoTitle": "Base Channel Glass Balcony Railing Sialkot | Rahman",
     "metaDesc": "Modern Frameless Aluminium Base Channel Glass Balcony Railing in Sialkot. 12mm laminated tempered glass, concealed shoe profile. Free estimate: +92 302 1054485.",
     "keywords": [
           "modern aluminium base channel glass balcony railing sialkot",

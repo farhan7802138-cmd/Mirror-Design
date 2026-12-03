@@ -11,6 +11,7 @@ import FloatingButtons from '../components/FloatingButtons.jsx';
 export default function ProductPage({ product: propProduct }) {
   const { slug } = useParams();
   const product = propProduct || products.find((p) => p.slug === slug);
+  const [activeImageIndex, setActiveImageIndex] = useState(0);
 
   if (!product) {
     return (
@@ -38,7 +39,6 @@ export default function ProductPage({ product: propProduct }) {
     ? product.images
     : [{ src: product.mainImage, alt: product.title }];
 
-  const [activeImageIndex, setActiveImageIndex] = useState(0);
   const currentImage = allImages[activeImageIndex] || allImages[0];
 
   // Helper for resolve image path
@@ -64,37 +64,40 @@ export default function ProductPage({ product: propProduct }) {
     related.push(...others);
   }
 
-  // Schema.org Product and BreadcrumbList
-  const productSchema = {
+  // Schema.org Service (custom quote-based fabrication, keeps /products/:slug URL & 0 price errors)
+  const serviceSchema = {
     '@context': 'https://schema.org',
-    '@type': 'Product',
-    name: product.title,
+    '@type': 'Service',
+    name: `${product.title} in Sialkot`,
+    serviceType: product.category === 'aluminium'
+      ? 'Custom Aluminium Fabrication & Installation'
+      : (product.category === 'glass' ? 'Custom Architectural Glass & Railing Installation' : 'Custom Mirror Design & Fabrication'),
     image: `https://mirrordesignsialkot.com${resolveImgSrc(product.mainImage)}`,
-    description: product.metaDesc || `Custom ${product.title} in Sialkot. Premium mirror, custom sizes, free estimate. Call/WhatsApp: +92 302 1054485.`,
-    brand: {
-      '@type': 'Brand',
-      name: 'Rahman Aluminium & Glass Works'
-    },
-    category: product.category === 'aluminium' ? 'Aluminium Work' : (product.category === 'glass' ? 'Glass Partitions & Cabins' : 'Mirrors & Glass'),
-    offers: {
-      '@type': 'Offer',
-      priceCurrency: 'PKR',
-      price: 'Enquire for price',
-      availability: 'https://schema.org/InStock',
-      url: `https://mirrordesignsialkot.com/products/${product.slug}`,
-      seller: {
-        '@type': 'HomeAndConstructionBusiness',
-        name: 'Rahman Aluminium & Glass Works',
-        telephone: '+923021054485',
-        address: {
-          '@type': 'PostalAddress',
-          streetAddress: 'Sialkot, Pakistan',
-          addressLocality: 'Sialkot',
-          addressRegion: 'Punjab',
-          addressCountry: 'PK'
-        }
+    description: product.metaDesc || `Custom ${product.title} in Sialkot. Custom sizes, free site measurement & professional installation. Call/WhatsApp: +92 302 1054485.`,
+    url: `https://mirrordesignsialkot.com/products/${product.slug}`,
+    provider: {
+      '@type': 'HomeAndConstructionBusiness',
+      name: 'Rahman Aluminium & Glass Works',
+      telephone: '+923021054485',
+      email: 'rahmanaluminiumworker@gmail.com',
+      address: {
+        '@type': 'PostalAddress',
+        streetAddress: 'Sialkot, Pakistan',
+        addressLocality: 'Sialkot',
+        addressRegion: 'Punjab',
+        addressCountry: 'PK'
       }
-    }
+    },
+    areaServed: [
+      { '@type': 'City', name: 'Sialkot' },
+      { '@type': 'City', name: 'Sialkot Cantt' },
+      { '@type': 'City', name: 'Daska' },
+      { '@type': 'City', name: 'Sambrial' },
+      { '@type': 'City', name: 'Pasrur' },
+      { '@type': 'City', name: 'Wazirabad Road' },
+      { '@type': 'City', name: 'Jamke Cheema' },
+      { '@type': 'City', name: 'Ugoki' }
+    ]
   };
 
   let breadcrumbCategoryLink = '/mirrors';
@@ -155,8 +158,8 @@ export default function ProductPage({ product: propProduct }) {
         keywords={product.keywords}
         canonical={`/products/${product.slug}`}
         ogImage={resolveImgSrc(product.mainImage)}
-        ogType="product"
-        schemas={[productSchema, breadcrumbSchema]}
+        ogType="website"
+        schemas={[serviceSchema, breadcrumbSchema]}
       />
 
       {/* 1. ANNOUNCEMENT BAR */}

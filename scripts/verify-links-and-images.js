@@ -51,7 +51,7 @@ htmlFiles.forEach(file => {
   // 2. Check internal links
   const linkMatches = [...content.matchAll(/<a[^>]+href=["']([^"']+)["']/gi)].map(m => m[1]);
   linkMatches.forEach(href => {
-    if (href.startsWith('http://') || href.startsWith('https://') || href.startsWith('mailto:') || href.startsWith('tel:') || href.startsWith('#') || href.startsWith('[') || href.startsWith('javascript:')) return;
+    if (href.startsWith('http://') || href.startsWith('https://') || href.startsWith('mailto:') || href.startsWith('tel:') || href.startsWith('#') || href.startsWith('javascript:')) return;
 
     checkedLinks++;
     let cleanHref = href.split('?')[0].split('#')[0];
